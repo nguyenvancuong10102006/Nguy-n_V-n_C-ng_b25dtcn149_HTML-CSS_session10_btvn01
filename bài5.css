@@ -1,0 +1,54 @@
+.giao {
+    width:360px;
+    height:180px;
+}
+.long {
+    width:160px;
+    height:180px;
+}
+img {
+    background-size: cover;
+    background-position:center;
+}
+section {
+    width:50%;
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap:23px;
+}
+h2 {
+    width:700px;
+    display:flex;
+    background-color:rgb(255, 255, 255);
+    justify-content: center;
+}
+.transition {
+    width:360px;
+    height:240px;
+    background-color:aliceblue;
+    text-align:center;
+    line-height:24px;
+    border-radius:20px;
+    overflow: hidden;
+}
+.transform {
+    width:160px;
+    height:240px;
+    background-color:aliceblue;
+    text-align:center;
+    line-height:24px;
+    border-radius:20px;
+    overflow: hidden;
+}
+.phong {
+    font-weight:800;
+}
+.giat {
+    font-size:14px;
+    color:rgb(255, 40, 40);
+}
+body {
+    display:flex;
+    justify-content: center;
+}

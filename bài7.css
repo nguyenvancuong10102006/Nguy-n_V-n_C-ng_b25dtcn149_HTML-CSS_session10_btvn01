@@ -1,0 +1,95 @@
+header {
+    background-image: url("https://file.hstatic.net/200000044142/article/thiet_ke_noi_that_phong_ngu_khach_san2_824a069e6a314706874145b548d1ea6d.jpg");
+    height:550px;
+    width:100%;
+    background-size:cover;
+    background-position:center;
+    color:rgb(241, 44, 44);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height:10px;
+}
+.position {
+    font-size:40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:700;
+}
+.giao {
+    font-size:22px;
+}
+img {
+    width:250px;
+    height:250px;
+    border-radius:20px;
+    background-size:cover;
+    background-position: center;
+}
+.transition {
+    position:relative;
+}
+.transform {
+    position:absolute;
+    color:rgb(14, 62, 255);
+    font-weight:700;
+    bottom:20px;
+    left:20px;
+
+}
+.long {
+    font-size:20px;
+}
+.feck {
+    width:66%;
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:20px;
+}
+.section {
+   display:flex;
+   justify-content: center;
+   padding:30px;
+    
+}
+.header {
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background-color:rgba(255, 0, 0, 0.58);
+    height:300px;
+}
+.box {
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width:100%;
+    justify-content: center;
+    gap:10px;
+    align-items: center;
+}
+.troi {
+    width:50%;
+    color:white;
+    display:flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+input {
+    width:200px;
+    height:30px;
+}
+footer {
+    background-color:rgb(24, 23, 23);
+    color:azure;
+    height:60px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
